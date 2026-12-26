@@ -8,7 +8,7 @@ Built by **Rafaa Chawali**, creative partner ([rafaachawali.com](https://rafaach
 1. **Intake**: asks for the brand (paste a website or pick a sector), what it's for (social post, LinkedIn branding, ad, poster), official vs. unofficial concept, and direction: the built-in house style or your own inspirations.
 2. **Brand scout**: reads the mark, colours, type, voice, heritage and current campaign from the brand's own site.
 3. **Style family**: Sports / performance, Heritage sport, Tech / SaaS, Fashion, Food & drink, Music / culture, each with proven layout recipes.
-4. **Design**: one idea per piece, 2–3 directions, real margin measuring, crop and imagery rules.
+4. **Design**: one idea per piece, 6 different directions to choose from, real margin measuring, crop and imagery rules.
 5. **Review**: checks margins, crops, edges, readability and the "AI vibes" reject list before showing you anything.
 
 ## Install

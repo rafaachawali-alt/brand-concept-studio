@@ -27,7 +27,7 @@ Ask these in order. Use a multiple-choice question tool if your environment has 
 4. **Which direction?**
    - "Try the house style": cinematic, minimal, dramatic, type-led (described in `references/taste.md` and `references/styles.md`)
    - "I have inspirations": ask them to paste links or images. Study them and extract the principle (layout, type, colour, light, idea), not the look.
-   - "Surprise me": 3 genuinely different directions.
+   - "Surprise me": 6 genuinely different directions (see Step 4).
 5. **Assets?** Do they have their own photos? A shoot, product shots, a single hero image? Own photography beats everything else. If none: stock, archive (public domain), or generated images (see `references/imagery.md`).
 
 Then confirm in one line what you'll make (e.g. "3 LinkedIn posts, 1080×1350, unofficial Wilson concept, house style, from your one shoot photo") and start.
@@ -61,7 +61,7 @@ Each piece is built on **one idea**, stated in a sentence before you design. Exa
 - "SERVE": a giant word behind the athlete, her head crossing the letters.
 - "Grip.": a tight inset photo on a flat brand-colour field.
 
-Offer **2–3 genuinely different directions, ~3 pieces each**. When the user says one lands, make 6–8 variations of that one. A series must vary: change placement, scale and composition between pieces; never the same template three times.
+Start every new brand with **6 genuinely different directions** to choose from. Each has its own text-layout structure and its own idea, not just the product shot: people, details, the logo, history. When the user says one lands, make 6–8 variations of that one. A series must vary: change placement, scale and composition between pieces; never the same template three times.
 
 ## Step 5. Build
 
@@ -83,13 +83,14 @@ Build each piece as an HTML artboard (or the design tool you have) at exact pixe
 Review like the art director, before the user sees it. Render every piece and check:
 
 1. **Margins**: equal on all sides, measured from the ink of letters and shapes, not from boxes (run `scripts/measure_ink.py`).
-2. **Nothing clipped or colliding**: letters vs photo edges, text vs faces, footer vs clothing.
+2. **Nothing clipped, colliding or crowded**: letters vs photo edges, text vs faces, footer vs clothing, elements sitting too close together.
 3. **Crops**: no heads cut flat, no hands cut at the wrist, no soft/blurry enlargement (never upscale a crop more than ~1.4× without a proper upscaler).
 4. **Edges**: if the subject overlaps type, the cut-out edge must be as crisp as the type (see `references/imagery.md` → "Subject over type").
 5. **Readability**: text never sits on busy or same-tone areas.
 6. **Orphans**: no single word alone on a last line; break lines by hand.
 7. **The reject list** in `references/taste.md`: if anything on it appears, fix it.
-8. **Series check**: put the pieces side by side. If two feel the same, change one.
+8. **Tiny details**: nothing off by a pixel, and no repeated element in slightly different colours.
+9. **Series check**: put the pieces side by side. If two feel the same, change one.
 
 Name what's good and what's weak in one or two lines when you deliver. Then ask what to push next.
 

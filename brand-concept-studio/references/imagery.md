@@ -5,6 +5,8 @@
 2. Real stock or archive photography that matches the style (cinematic, minimal, one subject). Check what's actually in the photo before captioning it.
 3. Generated images (only with the user's go-ahead, since they cost credits).
 
+If none of these gives you a convincing image, use a simple symbol that carries the meaning rather than a full illustrated scene. Illustrated scenes read as AI.
+
 ## Use one photo well
 When the user has a strong shoot, stick to **one image** and vary the story through crop, scale, colour treatment and type, not by mixing in weaker photos. Mixing sources is where quality drops.
 

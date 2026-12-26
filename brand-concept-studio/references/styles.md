@@ -31,7 +31,7 @@ After the brand scout, pick ONE family. Each has a light, a type, a palette logi
 
 ## 3. Tech / SaaS / AI
 - **Mood**: clarity, intelligence, one sharp idea. Show the product or a metaphor for it.
-- **Visual**: real UI (whole components, cropped cleanly, even padding), UI metaphors (a scrollbar, a highlighter, a cursor), graphic textures (pixel blocks, dot or number matrices), real photography of people working.
+- **Visual**: real UI (whole components, cropped cleanly, even padding), UI metaphors (a scrollbar, a highlighter, a cursor), graphic textures (pixel blocks, dot or number matrices). Build it from type, shapes and colour; no photos as backgrounds.
 - **Type**: the brand's sans, mixed weights in one family (bold first line, grey second line), set low in the frame. Swiss layouts, title on the left.
 - **Palette**: brand colours only; "on/off" colour (everything in one ink until it's the subject, then full colour).
 - **Recipes**: one-UI-detail post, before/after, big number post (only real numbers), a carousel that tells one argument.

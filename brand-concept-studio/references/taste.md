@@ -5,6 +5,8 @@
 - **No AI slop.** Taste is the job. Throw work away rather than ship something that looks like AI made it.
 - **Simple, dramatic, minimal, meaningful.** One subject, one light, one idea, lots of space.
 - **Made with care.** Every element is placed on purpose, never "thrown" on the canvas.
+- **Minimal still has to stop people.** Make an image people stop and look at: real meaning, visual psychology, and deep attention to detail.
+- **Every brand gets its own world.** Never carry images or visual motifs from one client or project into another.
 - **Push past the reference.** Aim for better than the brand's own work, not a copy of it.
 
 ## The house style (when the user says "try your style")
@@ -23,6 +25,7 @@
 - Glossy gradients, glows, orbs, particles, lens flares.
 - Cut-out people pasted on a new background with no shadow, halos around hair, floating feet.
 - Blurry enlarged crops.
+- An image floating over a blurred copy of itself, heavily rounded corners (keep rounding subtle).
 - Generated logos, text or patches on clothing and objects.
 - A series where every piece is the same layout.
 - Copy that rhymes, preaches or means nothing.
